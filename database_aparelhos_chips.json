@@ -1108,6 +1108,36 @@
       "observacao": "",
       "criado_em": "2026-11-25T13:21:54",
       "atualizado_em": "2026-11-25T13:21:54"
+    },
+    {
+      "id": "df108c08-8745-43ba-a46a-b8bf665e33ce",
+      "responsavel": "THAYNA & ANA",
+      "cpf": "328.651.778-07",
+      "cargo": "AUXILIAR LOGISTICA",
+      "localizacao": "CDSP2",
+      "telefone": "(11) 95821-0811",
+      "operadora": "VIVO",
+      "tipo_chip": "CHIP FÍSICO",
+      "status_linha": "ATIVA",
+      "classificacao_linha": "CORPORATIVO / PAGO",
+      "imei": "357239731326412",
+      "imei2": "357239731326420",
+      "marca": "MOTOROLA",
+      "modelo": "E7 PLUS",
+      "status_aparelho": "EM USO",
+      "senha_celular": "9129",
+      "email_celular": "torredecontrole02.gdslog@gmail.com",
+      "senha_email": "Azul12345@",
+      "life_status": "INATIVO",
+      "telefone_life": "(11) 95821-0811",
+      "email_life": "torredecontrole02.gdslog@gmail.com",
+      "senha_life": "Azul12345@",
+      "traccar_status": "INATIVO",
+      "traccar_identificador": "",
+      "traccar_ultima_atualizacao": "10/12/2026",
+      "observacao": "",
+      "criado_em": "2026-12-10T19:01:45",
+      "atualizado_em": "2026-12-10T19:01:45"
     }
   ]
 }
