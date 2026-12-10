@@ -421,11 +421,11 @@
     },
     {
       "id": "84e5a130-c0df-4f3a-8c39-2bf3d7500e12",
-      "responsavel": "ANA PAULA SOUZA  ( SAC)",
+      "responsavel": "BLACK",
       "cpf": "328.651.778-07",
-      "cargo": "AUXILIAR DE LOGISTICA",
-      "localizacao": "CDSP2",
-      "telefone": "(11) 95821-0811",
+      "cargo": "APOIO",
+      "localizacao": "ASSISTÊNCIA",
+      "telefone": "(11) 94004-7829",
       "operadora": "VIVO",
       "tipo_chip": "CHIP FÍSICO",
       "status_linha": "ATIVA",
@@ -434,7 +434,7 @@
       "imei2": "354694118185281",
       "marca": "GALAXY",
       "modelo": "A01",
-      "status_aparelho": "EM USO",
+      "status_aparelho": "ASSISTÊNCIA",
       "senha_celular": "",
       "email_celular": "torredecontrole02.gdslog@gmail.com",
       "senha_email": "Azul12345@",
@@ -444,10 +444,10 @@
       "senha_life": "Azul12345@",
       "traccar_status": "ATIVO",
       "traccar_identificador": "44477562",
-      "traccar_ultima_atualizacao": "14/10/2026",
-      "observacao": "",
+      "traccar_ultima_atualizacao": "10/12/2026",
+      "observacao": "10/12 - APARELHO COM A BATERIA ESTUFADA.",
       "criado_em": "2026-10-14T19:06:18",
-      "atualizado_em": "2026-10-14T19:06:18"
+      "atualizado_em": "2026-12-10T18:58:51"
     },
     {
       "id": "040b51b4-16cc-46d6-aad9-2ded4b156f53",
